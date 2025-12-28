@@ -24,6 +24,48 @@
   }
 }
 
+
+.splide-conoce .splide__slide {
+  @apply md:w-260!;
+  /* margin-left: 0 !important;
+  margin-right: 0 !important; */
+  img {
+    opacity: 0.7;
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+  }
+
+  &.is-prev {
+    img {
+      @apply md:h-121.25 h-37.5 transition-all;
+    }
+  }
+
+  &.is-next {
+    img {
+      @apply md:h-121.25 h-37.5 transition-all;
+    }
+  }
+
+
+  &.is-active {
+    img {
+      opacity: 1;
+      transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+      @apply md:w-260! md:h-146.25! w-75! h-50! object-cover transition-all;
+    }
+
+  }
+}
+
+.splide-conoce .splide__pagination {
+  @apply bottom-[-2.5em];
+
+  .splide__pagination__page {
+    @apply bg-gray-500
+  }
+}
+
+
 /* :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
