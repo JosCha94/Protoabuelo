@@ -30,33 +30,52 @@ export default function Galeria() {
     }
   }, []);
 
-  return (
-    <section id="areas" className="">
-
+  return (<>
+    <section id="galeria" className="mt-16">
+      <div className='w-fit flex justify-center items-center gap-2 mx-auto'>
+        <div className='w-85.75 border-b border-accent'></div>
+        <p className='font-normal font-playfair-display text-[40px] text-accent'>Nuestro proceso</p>
+        <div className='w-85.75 border-b border-accent'></div>
+      </div>
+      <div className='py-13 w-fit justify-between mx-auto gap-3 flex'>
+        <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Cosecha y
+          Preparación</button>
+        <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Fermentación y
+          Elaboración</button>
+        <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Crianza y
+          Embotellado</button>
+      </div>
       <div className="splide splide-conoce">
         <div className="splide__track">
           <div className="splide__list">
             <div className="splide__slide flex items-center transition-all">
-              <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
-                alt="Valle de Majes" width="1040"
-                height="585" title="Valle de Majes"
-              />
+              <div className="div-1">
+                <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
+                  alt="Valle de Majes" width="1040"
+                  height="585" title="Valle de Majes"
+                />
+              </div>
             </div>
             <div className="splide__slide flex items-center transition-all">
-              <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
-                alt="Imagen 2" width="1040"
-                height="585" title="Imagen 2"
-              />
+              <div className="div-1">
+                <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
+                  alt="Valle de Majes" width="1040"
+                  height="585" title="Valle de Majes"
+                />
+              </div>
             </div>
             <div className="splide__slide flex items-center transition-all">
-              <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
-                alt="Imagen 3" width="1040"
-                height="585" title="Imagen 3"
-              />
+              <div className="div-1">
+                <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
+                  alt="Valle de Majes" width="1040"
+                  height="585" title="Valle de Majes"
+                />
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
+  </>
   )
 }

@@ -6,6 +6,7 @@ import Header from './sections/header'
 import Banner from './sections/banner'
 import Galeria from './sections/galeria'
 import Footer from './sections/footer'
+import Extra from './sections/extra'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -16,7 +17,7 @@ function App() {
       <main>
         <Banner />
         <Galeria />
-
+        <Extra />
       </main>
       <Footer />
 

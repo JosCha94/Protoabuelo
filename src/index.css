@@ -1,12 +1,32 @@
+/* Clase personalizada para usar la fuente Playfair Display */
+.font-playfair-display {
+  font-family: var(--font-serif);
+}
+
+.font-lato {
+  font-family: var(--font-mono);
+}
+
+.verde-oscuro {
+  color: var(--font-mono);
+}
+
 @import "tailwindcss";
+@import '@fontsource-variable/playfair-display';
+@import '@fontsource/lato';
 
 @theme {
   /* Colores personalizados */
   --color-primary: #3b82f6;
   --color-secondary: #8b5cf6;
+  --color-accent: #6C7A68;
+  --color-white-2: #F7F3EF;
+  --color-gray: #3B3B3B;
   
   /* Fuentes personalizadas */
   --font-sans: system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-mono: 'Lato', monospace;
   
   /* Espaciados personalizados */
   /* --spacing-custom */
@@ -24,14 +44,22 @@
   }
 }
 
+html {
+  scroll-behavior: smooth; /* Esta línea activa el scroll suave */
+}
 
-.splide-conoce .splide__slide {
-  @apply md:w-260!;
+.container {
+  @apply mx-auto px-4;
+  max-width: 1440px;
+}
+.splide-conoce .splide__slide  {
+  @apply md:w-260! md:h-146.25! flex items-center ;
   /* margin-left: 0 !important;
   margin-right: 0 !important; */
   img {
     opacity: 0.7;
     transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+    @apply md:h-121.25 h-37.5 transition-all;
   }
 
   &.is-prev {
