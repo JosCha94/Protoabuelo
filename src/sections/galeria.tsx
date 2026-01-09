@@ -37,7 +37,7 @@ export default function Galeria() {
         <p className='font-normal font-playfair-display text-[40px] text-accent'>Nuestro proceso</p>
         <div className='w-85.75 border-b border-accent'></div>
       </div>
-      <div className='py-13 w-fit justify-between mx-auto gap-3 flex'>
+      <div className='pt-13 pb-15 w-fit justify-between mx-auto gap-3 flex'>
         <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Cosecha y
           Preparación</button>
         <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Fermentación y
