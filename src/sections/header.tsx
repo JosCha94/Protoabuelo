@@ -2,7 +2,7 @@ import Logo from '../assets/protoabuelo_logo.jpg'
 
 export default function Header() {
   return (
-    <header className='flex justify-between fixed top-0 left-0 w-full z-50 bg-transparent'>
+    <header className='flex justify-between fixed top-0 left-0 md:w-full z-50 bg-transparent'>
       <div className="px-4">
         <div className='relative group'>
           <div className='w-13 h-13 p-1 rounded-full overflow-hidden bg-white flex items-center justify-center m-4 border border-accent'>

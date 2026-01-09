@@ -52,25 +52,26 @@ html {
   @apply mx-auto px-4;
   max-width: 1440px;
 }
+
 .splide-conoce .splide__slide  {
-  @apply md:w-260! md:h-146.25! flex items-center ;
+  @apply md:w-260! md:h-146.25!  flex items-center ;
   /* margin-left: 0 !important;
   margin-right: 0 !important; */
   img {
     opacity: 0.7;
     transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
-    @apply md:h-121.25 h-37.5 transition-all;
+    @apply md:h-121.25  transition-all;
   }
 
   &.is-prev {
     img {
-      @apply md:h-121.25 h-37.5 transition-all;
+      @apply md:h-121.25  transition-all;
     }
   }
 
   &.is-next {
     img {
-      @apply md:h-121.25 h-37.5 transition-all;
+      @apply md:h-121.25  transition-all;
     }
   }
 
@@ -79,7 +80,7 @@ html {
     img {
       opacity: 1;
       transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
-      @apply md:w-260! md:h-146.25! w-75! h-50! object-cover transition-all;
+      @apply md:w-260! md:h-146.25!  object-cover transition-all;
     }
 
   }

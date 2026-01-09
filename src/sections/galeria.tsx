@@ -31,13 +31,13 @@ export default function Galeria() {
   }, []);
 
   return (<>
-    <section id="galeria" className="mt-16">
+    <section id="galeria" className="mt-16 w-full overflow-x-hidden md:pb-0 pb-15">
       <div className='w-fit flex justify-center items-center gap-2 mx-auto'>
-        <div className='w-85.75 border-b border-accent'></div>
-        <p className='font-normal font-playfair-display text-[40px] text-accent'>Nuestro proceso</p>
-        <div className='w-85.75 border-b border-accent'></div>
+        <div className='md:w-85.75 w-25 border-b border-accent'></div>
+        <p className='font-normal font-playfair-display md:text-[40px] text-[28px] text-accent md:w-auto w-37.5 leading-6 text-center'>Nuestro proceso</p>
+        <div className='md:w-85.75 w-25 border-b border-accent'></div>
       </div>
-      <div className='pt-13 pb-15 w-fit justify-between mx-auto gap-3 flex'>
+      <div className='pt-13 pb-15 w-fit justify-between mx-auto gap-3 flex md:flex-row flex-col'>
         <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Cosecha y
           Preparación</button>
         <button className='w-50 h-16 font-normal text-[18px]  font-lato border-2 border-accent hover:font-bold hover:bg-accent text-accent hover:text-white-2 text-center px-9 py-1 transition-all hover:tracking-wide cursor-pointer'>Fermentación y
@@ -48,6 +48,14 @@ export default function Galeria() {
       <div className="splide splide-conoce">
         <div className="splide__track">
           <div className="splide__list">
+            <div className="splide__slide flex items-center transition-all">
+              <div className="div-1">
+                <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
+                  alt="Valle de Majes" width="1040"
+                  height="585" title="Valle de Majes"
+                />
+              </div>
+            </div>
             <div className="splide__slide flex items-center transition-all">
               <div className="div-1">
                 <img src="https://www.machupicchu.biz/sites/default/files/valle-majes.png"
