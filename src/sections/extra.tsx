@@ -65,7 +65,7 @@ export default function Extra() {
   console.log("Clave actual:", clave);
 
   return (
-    <section id="extra" className="w-full h-140 flex items-center justify-center">
+    <section id="extra" className="w-full h-140 flex items-center justify-center px-4">
       <div
         className="text-center mt-12.5 outline-none"
         ref={containerRef}
@@ -76,13 +76,13 @@ export default function Extra() {
           Haz clic en una imagen para seleccionarla. Usa las flechas <b>← Izquierda</b> y <b>Derecha →</b> para cambiar la imagen en la seleccionada:
         </p>
         <br />
-        <div className="flex gap-3 w-fit mx-auto">
+        <div className="flex gap-3 md:w-fit w-full mx-auto items-center">
           {[0, 1, 2].map((i) => (
             <img
               key={i}
               className={
-                `option w-75 h-50 object-contain rounded-2xl mt-5 border-2 border-solid border-gray-2 ` +
-                (seleccionada === i ? "selected border-blue-500" : "")
+                `option md:w-75 md:h-50 w-[30%] h-auto object-contain rounded-2xl mt-5 border-2 border-solid border-gray-2 mr-0!` +
+                (seleccionada === i ? "selected border-blue-500! shadow-[0_0_15px_rgba(59,130,246,0.8)]! rounded-lg! md:p-4 p-2!" : "")
               }
               src={galeria[indices[i]].url}
               alt={galeria[indices[i]].nombre}
@@ -90,6 +90,36 @@ export default function Extra() {
               style={{ cursor: "pointer", marginRight: 10 }}
             />
           ))}
+        </div>
+        <div className="w-full">
+          {/* Flecha izquierda solo en mobile */}
+          <button
+            className="md:hidden p-2 text-2xl"
+            aria-label="Anterior"
+            onClick={() =>
+              setIndices(prev => {
+                const nuevos = [...prev];
+                nuevos[seleccionada] = (nuevos[seleccionada] - 1 + galeria.length) % galeria.length;
+                return nuevos;
+              })
+            }
+          >
+            &#8592;
+          </button>
+          {/* Flecha derecha solo en mobile */}
+          <button
+            className="md:hidden p-2 text-2xl"
+            aria-label="Siguiente"
+            onClick={() =>
+              setIndices(prev => {
+                const nuevos = [...prev];
+                nuevos[seleccionada] = (nuevos[seleccionada] + 1) % galeria.length;
+                return nuevos;
+              })
+            }
+          >
+            &#8594;
+          </button>
         </div>
       </div>
     </section>
