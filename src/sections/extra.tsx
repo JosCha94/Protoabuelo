@@ -12,7 +12,7 @@ export default function Extra() {
   // Estado para los índices de cada imagen
   const [indices, setIndices] = useState([0, 0, 0]);
   // Estado para la imagen seleccionada
-  const [seleccionada, setSeleccionada] = useState(0);
+  const [seleccionada, setSeleccionada] = useState(99);
 
   // Derivar clave directamente de indices: SIEMPRE el nombre actual mostrado en cada posición
   const clave = {
