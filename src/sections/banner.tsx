@@ -1,10 +1,13 @@
+import fondo from '../assets/fondo.png';
 export default function Banner() {
   return (
     <section id="banner" className="w-full h-screen relative">
 
       <h1 className="hidden">Protoabuelo</h1>
+      <p className='font-lato text-[2.1rem] text-white text-center absolute top-0 left-0 w-full mt-5'>Protoabuelo</p>
 
 
+      <p className='font-playfair-display md:text-[3.875rem] text-[3rem] text-white absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2'>Próximamente</p>
 
 
 
@@ -18,7 +21,7 @@ export default function Banner() {
         <span id="audioIcon" className="W-20 H-20">🔊</span>
       </button> */}
 
-      <div style={{ backgroundImage: "url('https://www.machupicchu.biz/sites/default/files/valle-majes.png')" }}
+      <div style={{ backgroundImage: `url(${fondo})` }}
         className="w-full h-full bg-center bg-cover bg-no-repeat">
       </div>
 

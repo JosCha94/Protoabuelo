@@ -65,14 +65,24 @@ export default function Extra() {
   console.log("Clave actual:", clave);
 
   return (
-    <section id="extra" className="w-full h-140 flex items-center justify-center px-4">
+    <section id="extra" className="w-full h-140 flex items-center justify-center px-4 bg-bg-[#fdfbf7]">
       <div
-        className="text-center mt-12.5 outline-none"
+        className="text-center outline-none"
         ref={containerRef}
         tabIndex={0}
         style={{ width: "100%" }}
       >
-        <p>
+
+        <div className='w-fit flex justify-center items-center gap-2 mx-auto mb-10'>
+          <div className='md:w-85.75 w-22 border-b border-accent'></div>
+          <p className='font-normal font-playfair-display md:text-[40px] text-[28px] text-accent md:w-auto w-37.5 leading-6 text-center'>Código del autor</p>
+          <div className='md:w-85.75 w-22 border-b border-accent'></div>
+        </div>
+
+        <p className="md:block hidden">
+          Haz clic en una imagen para seleccionarla. Usa las flechas del teclado para cambiar la imagen en la seleccionada:
+        </p>
+        <p className="md:hidden block">
           Haz clic en una imagen para seleccionarla. Usa las flechas <b>← Izquierda</b> y <b>Derecha →</b> para cambiar la imagen en la seleccionada:
         </p>
         <br />
@@ -82,7 +92,7 @@ export default function Extra() {
               key={i}
               className={
                 `option md:w-75 md:h-50 w-[30%] h-auto object-contain rounded-2xl mt-5 border-2 border-solid border-gray-2 mr-0!` +
-                (seleccionada === i ? "selected border-blue-500! shadow-[0_0_15px_rgba(59,130,246,0.8)]! rounded-lg! md:p-4 p-2!" : "")
+                (seleccionada === i ? "selected border-accent! shadow-[0_0_15px_rgba(139,69,19,0.3)]! rounded-lg! md:p-4 p-2! " : "")
               }
               src={galeria[indices[i]].url}
               alt={galeria[indices[i]].nombre}
@@ -91,34 +101,24 @@ export default function Extra() {
             />
           ))}
         </div>
-        <div className="w-full">
-          {/* Flecha izquierda solo en mobile */}
+
+
+        <div className="flex justify-center gap-10 mt-5 md:hidden">
           <button
-            className="md:hidden p-2 text-2xl"
-            aria-label="Anterior"
-            onClick={() =>
-              setIndices(prev => {
-                const nuevos = [...prev];
-                nuevos[seleccionada] = (nuevos[seleccionada] - 1 + galeria.length) % galeria.length;
-                return nuevos;
-              })
-            }
+            className="w-12 h-12 flex items-center justify-center rounded-full border border-accent/20 bg-accent/5 active:scale-90 transition-all"
+            onClick={() => setIndices(prev => {
+              const n = [...prev]; n[seleccionada] = (n[seleccionada] - 1 + galeria.length) % galeria.length; return n;
+            })}
           >
-            &#8592;
+            <span className="text-accent text-xl">←</span>
           </button>
-          {/* Flecha derecha solo en mobile */}
           <button
-            className="md:hidden p-2 text-2xl"
-            aria-label="Siguiente"
-            onClick={() =>
-              setIndices(prev => {
-                const nuevos = [...prev];
-                nuevos[seleccionada] = (nuevos[seleccionada] + 1) % galeria.length;
-                return nuevos;
-              })
-            }
+            className="w-12 h-12 flex items-center justify-center rounded-full border border-accent/20 bg-accent/5 active:scale-90 transition-all"
+            onClick={() => setIndices(prev => {
+              const n = [...prev]; n[seleccionada] = (n[seleccionada] + 1) % galeria.length; return n;
+            })}
           >
-            &#8594;
+            <span className="text-accent text-xl">→</span>
           </button>
         </div>
       </div>
