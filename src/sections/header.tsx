@@ -65,7 +65,7 @@ export default function Header() {
             </a>
             <div className="h-[1px] w-full bg-white/10"></div>
             <a href="#extra" className='font-serif text-[15px] text-white/90 hover:scale-105 hover:text-white transition-all duration-300 tracking-wide'>
-              Extra
+              Código
             </a>
           </div>
         </div>
